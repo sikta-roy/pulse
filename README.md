@@ -105,7 +105,7 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/deepsingh132/pulse.git
+git clone https://github.com/sikta-roy/pulse.git
 cd pulse
 ```
 
